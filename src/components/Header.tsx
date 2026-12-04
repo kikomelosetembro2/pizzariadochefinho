@@ -212,12 +212,12 @@ export const Header: React.FC = () => {
               )}
             </button>
 
-            {/* Theme Toggle Button (Dark <-> Artisanal Pastel Light) */}
+            {/* Theme Toggle Button (White Light <-> Dark Charcoal) */}
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label={theme === 'dark' ? 'Alternar para modo claro pastel' : 'Alternar para modo escuro'}
-              title={theme === 'dark' ? 'Ativar Modo Claro Pastel Artesanal' : 'Ativar Modo Escuro'}
+              aria-label={theme === 'dark' ? 'Alternar para fundo branco' : 'Alternar para modo escuro'}
+              title={theme === 'dark' ? 'Ativar Fundo Branco (Modo Claro)' : 'Ativar Modo Escuro'}
               className="flex items-center gap-1.5 p-2 sm:px-2.5 sm:py-2 rounded-xl bg-[#262C29] hover:bg-[#2E3632] border border-white/10 text-stone-200 text-xs font-semibold transition-all active:scale-95 shrink-0"
             >
               {theme === 'dark' ? (

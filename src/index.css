@@ -68,133 +68,140 @@ h1, h2, h3, h4, .font-display {
 }
 
 /* ==========================================================================
-   ARTISANAL PIZZERIA PASTEL LIGHT MODE (html.light-pastel)
-   Palette: Farinha / Massa (#FDF6EC), Papel Manteiga (#FFFBF4),
-   Trigo Suave (#F5E9D8), Manjericão Pastel (#E6F4EC / #007A3D),
-   Tomate San Marzano Pastel (#FCE8EB / #C8102E), Espresso (#2B211B)
+   CRISP WHITE LIGHT MODE (html.light-pastel)
+   Primary Canvas: Pure White (#FFFFFF), Soft Nested Surface (#F8FAFC / #F3F4F6),
+   Italian Accents: Manjericão (#007A3D), Tomate San Marzano (#C8102E), Charcoal Ink (#1F2421)
    ========================================================================== */
 html.light-pastel body {
-  background-color: #FDF6EC;
-  color: #2B211B;
+  background-color: #FFFFFF;
+  color: #1F2421;
 }
 
 html.light-pastel ::-webkit-scrollbar-track {
-  background: #F5E9D8;
+  background: #F3F4F6;
 }
 html.light-pastel ::-webkit-scrollbar-thumb {
-  background: #D6C1AA;
+  background: #CBD5E1;
 }
 html.light-pastel ::-webkit-scrollbar-thumb:hover {
   background: #C8102E;
 }
 
-/* Primary Canvas & Surfaces */
+/* Primary Canvas & Surfaces -> Pure White */
 html.light-pastel .bg-\[\#1F2421\] {
-  background-color: #FDF6EC;
+  background-color: #FFFFFF;
 }
 html.light-pastel .bg-\[\#1F2421\]\/95 {
-  background-color: rgba(253, 246, 236, 0.94);
+  background-color: rgba(255, 255, 255, 0.96);
 }
 html.light-pastel .bg-\[\#171B19\],
 html.light-pastel .bg-\[\#161A18\] {
-  background-color: #F6EBDC;
+  background-color: #FFFFFF;
+}
+html.light-pastel .bg-\[\#171B19\]\/50 {
+  background-color: #F8FAFC;
 }
 html.light-pastel .bg-\[\#262C29\] {
-  background-color: #FFFBF4;
+  background-color: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
 }
 html.light-pastel .bg-\[\#2E3632\],
 html.light-pastel .bg-\[\#2E3531\],
 html.light-pastel .hover\:bg-\[\#262C29\]:hover,
 html.light-pastel .hover\:bg-\[\#2E3632\]:hover,
 html.light-pastel .hover\:bg-\[\#2E3531\]:hover {
-  background-color: #F3E5D3;
+  background-color: #F3F4F6;
 }
 html.light-pastel .bg-\[\#1D221F\],
 html.light-pastel .bg-\[\#191E1B\] {
-  background-color: #EFE1CE;
+  background-color: #F3F4F6;
 }
 
-/* Hero & Loyalty Pastel Gradients */
+/* Hero & Loyalty Gradients -> Crisp White */
 html.light-pastel .bg-gradient-to-b.from-\[\#171B19\] {
-  background-image: linear-gradient(to bottom, #F8ECDC 0%, #FBF3E7 55%, #FDF6EC 100%);
+  background-image: linear-gradient(to bottom, #FFFFFF 0%, #FFFFFF 100%);
 }
 html.light-pastel .bg-gradient-to-r.from-\[\#262C29\],
 html.light-pastel .bg-gradient-to-br.from-\[\#262C29\] {
-  background-image: linear-gradient(135deg, #EDF7F0 0%, #FBF1E3 100%);
+  background-image: linear-gradient(135deg, #FFFFFF 0%, #F2FBF6 100%);
 }
 html.light-pastel .from-\[\#1F2421\]:not(.hero-image-scrim) {
-  --tw-gradient-from: #FDF6EC;
+  --tw-gradient-from: #FFFFFF;
 }
 
 /* Borders & Dividers */
 html.light-pastel .border-white\/5 {
-  border-color: rgba(138, 101, 68, 0.14);
+  border-color: rgba(15, 23, 42, 0.09);
 }
 html.light-pastel .border-white\/10 {
-  border-color: rgba(138, 101, 68, 0.22);
+  border-color: rgba(15, 23, 42, 0.12);
 }
 html.light-pastel .border-white\/15,
 html.light-pastel .border-white\/20,
 html.light-pastel .border-\[\#FAF8F5\]\/20 {
-  border-color: rgba(138, 101, 68, 0.28);
+  border-color: rgba(15, 23, 42, 0.16);
 }
 html.light-pastel .divide-white\/5 > :not(:last-child) {
-  border-color: rgba(138, 101, 68, 0.14);
+  border-color: rgba(15, 23, 42, 0.08);
 }
 
 /* Neutral Translucent Surfaces */
 html.light-pastel .bg-white\/5 {
-  background-color: rgba(138, 101, 68, 0.08);
+  background-color: #F3F4F6;
 }
 html.light-pastel .bg-white\/10,
 html.light-pastel .hover\:bg-white\/10:hover {
-  background-color: rgba(138, 101, 68, 0.14);
+  background-color: #E5E7EB;
 }
 html.light-pastel .bg-white\/20,
 html.light-pastel .hover\:bg-white\/20:hover,
 html.light-pastel .hover\:bg-white\/5:hover {
-  background-color: rgba(138, 101, 68, 0.20);
+  background-color: #E5E7EB;
+}
+html.light-pastel .hover\:bg-white\/\[0\.02\]:hover,
+html.light-pastel .hover\:bg-white\/\[0\.03\]:hover {
+  background-color: #F8FAFC;
 }
 html.light-pastel .bg-white {
-  border: 1px solid rgba(138, 101, 68, 0.22);
+  border: 1px solid rgba(15, 23, 42, 0.12);
 }
 html.light-pastel .bg-black\/20 {
-  background-color: #F5E9D8;
+  background-color: #F8FAFC;
 }
 html.light-pastel .bg-black\/40 {
-  background-color: #EADBC8;
+  background-color: #E2E8F0;
 }
 html.light-pastel .bg-black\/80,
 html.light-pastel .bg-black\/85 {
-  background-color: rgba(43, 33, 27, 0.58);
+  background-color: rgba(15, 23, 42, 0.52);
 }
 
 /* Typography Hierarchy */
 html.light-pastel .text-\[\#FAF8F5\],
 html.light-pastel .text-white {
-  color: #2B211B;
+  color: #1F2421;
 }
 html.light-pastel .text-stone-200,
 html.light-pastel .text-stone-300 {
-  color: #4E4037;
+  color: #374151;
 }
 html.light-pastel .text-stone-400,
 html.light-pastel .text-gray-400 {
-  color: #756458;
+  color: #6B7280;
 }
 html.light-pastel .text-stone-500,
 html.light-pastel .text-stone-600 {
-  color: #9A8779;
+  color: #9CA3AF;
 }
 html.light-pastel .hover\:text-white:hover {
-  color: #2B211B;
+  color: #111827;
 }
 html.light-pastel .placeholder-stone-400::placeholder,
 html.light-pastel .placeholder-stone-500::placeholder {
-  color: #9A8779;
+  color: #9CA3AF;
 }
 
-/* Artisanal Pastel Semantic Accents */
+/* Semantic Accents */
 html.light-pastel .text-\[\#008C45\] {
   color: #007A3D;
 }
@@ -212,10 +219,11 @@ html.light-pastel .text-amber-400 {
 }
 html.light-pastel .bg-red-950\/30,
 html.light-pastel .bg-red-950\/40,
+html.light-pastel .bg-red-950\/60,
 html.light-pastel .bg-rose-950,
 html.light-pastel .hover\:bg-red-950\/30:hover,
 html.light-pastel .hover\:bg-red-950\/40:hover {
-  background-color: #FCE8EB;
+  background-color: #FEE2E2;
 }
 html.light-pastel .text-red-300,
 html.light-pastel .text-red-400,
@@ -231,9 +239,9 @@ html.light-pastel .text-emerald-400 {
   color: #047857;
 }
 
-/* Soft Warm Card Elevation in Light Mode */
+/* Soft Card Elevation in White Mode */
 html.light-pastel .hover\:shadow-black\/50:hover {
-  --tw-shadow-color: rgba(138, 101, 68, 0.18);
+  --tw-shadow-color: rgba(15, 23, 42, 0.12);
 }
 
 /* Preserve crisp white ink on solid colored CTAs, badges, and dark overlays */
@@ -297,7 +305,7 @@ html.light-pastel .bg-black\/75 .text-red-400 {
 /* Preserve Italian tricolor center stripe crisp white */
 html.light-pastel .grid-cols-3 > .bg-\[\#FAF8F5\],
 html.light-pastel .flex > .bg-\[\#FAF8F5\] {
-  background-color: #FFFFFF;
+  background-color: #F3F4F6;
 }
 
 /* ==========================================================================
@@ -359,27 +367,27 @@ html.light-pastel .flex > .bg-\[\#FAF8F5\] {
 }
 
 html.light-pastel .skeleton-italian-surface {
-  background-color: #EFE1CE;
+  background-color: #F3F4F6;
   background-image: linear-gradient(
     110deg,
-    rgba(239, 225, 206, 0) 20%,
-    rgba(0, 140, 69, 0.18) 38%,
-    rgba(255, 251, 244, 0.72) 50%,
-    rgba(200, 16, 46, 0.16) 62%,
-    rgba(239, 225, 206, 0) 80%
+    rgba(243, 244, 246, 0) 20%,
+    rgba(0, 140, 69, 0.16) 38%,
+    rgba(255, 255, 255, 0.85) 50%,
+    rgba(200, 16, 46, 0.14) 62%,
+    rgba(243, 244, 246, 0) 80%
   );
   background-size: 220% 100%;
 }
 
 html.light-pastel .skeleton-italian-line {
-  background-color: #E5D4BE;
+  background-color: #E5E7EB;
   background-image: linear-gradient(
     105deg,
-    rgba(229, 212, 190, 0) 25%,
-    rgba(0, 140, 69, 0.2) 42%,
-    rgba(250, 248, 245, 0.85) 50%,
-    rgba(200, 16, 46, 0.18) 58%,
-    rgba(229, 212, 190, 0) 75%
+    rgba(229, 231, 235, 0) 25%,
+    rgba(0, 140, 69, 0.18) 42%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(200, 16, 46, 0.16) 58%,
+    rgba(229, 231, 235, 0) 75%
   );
   background-size: 220% 100%;
 }

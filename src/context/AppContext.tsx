@@ -117,7 +117,7 @@ const STORAGE_KEYS = {
   USERS: 'chefinho_users_v1',
   CURRENT_USER: 'chefinho_current_user_v1',
   CART: 'chefinho_cart_v1',
-  THEME: 'chefinho_theme_v1',
+  THEME: 'chefinho_theme_v2',
 };
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -207,13 +207,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [searchTerm, setSearchTerm] = useState<string>('');
   const [selectedCategory, setSelectedCategory] = useState<ProductCategory | 'todas'>('todas');
 
-  // Theme Mode (Dark Charcoal vs Artisanal Pastel Light)
+  // Theme Mode (White Light Default vs Dark Charcoal)
   const [theme, setTheme] = useState<ThemeMode>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEYS.THEME);
-      return saved === 'light' ? 'light' : 'dark';
+      return saved === 'dark' ? 'dark' : 'light';
     } catch {
-      return 'dark';
+      return 'light';
     }
   });
 
@@ -229,7 +229,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
     const themeColorMeta = document.querySelector('meta[name="theme-color"]');
     if (themeColorMeta) {
-      themeColorMeta.setAttribute('content', theme === 'light' ? '#FDF6EC' : '#1F2421');
+      themeColorMeta.setAttribute('content', theme === 'light' ? '#FFFFFF' : '#1F2421');
     }
 
     try {
